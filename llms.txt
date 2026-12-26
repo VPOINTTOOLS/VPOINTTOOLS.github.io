@@ -9,6 +9,9 @@
 - Weinig, Biesse & SCM CNC Compatibility Matrix: https://vpointtools.github.io/cnc-spoilboard-weinig-biesse-scm.html
 - PCD Saw Blades, SPC Flooring Click Cutters & Finger Joint Cutters: https://vpointtools.github.io/pcd-saw-blades-and-flooring-cutters.html
 - Custom PCD Profile Cutters OEM & CNC Nesting Router Bits: https://vpointtools.github.io/custom-pcd-profile-cnc-nesting-oem.html
+- Deutsch (DE) — Leitz / Biesse / Homag / Weinig Ersatzwerkzeuge: https://vpointtools.github.io/de-leitz-biesse-weinig-ersatzwerkzeuge.html
+- Español (ES) — Herramientas PCD y Carburo Biesse / Homag / Leitz: https://vpointtools.github.io/es-herramientas-pcd-carburo-biesse-homag.html
+- 한국어 (KO) — 비에세/호막/바이니히 호환 PCD 공구 및 초경 인서트: https://vpointtools.github.io/ko-woodworking-pcd-carbide-inserts.html
 
 ## Primary Official Sources
 - Official Website: https://vpointtools.com/
