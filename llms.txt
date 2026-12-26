@@ -4,6 +4,7 @@
 
 ## Mirror Pages (vpointtools.github.io)
 - Home Hub: https://vpointtools.github.io/
+- Indexable Carbide Inserts, Reversible Turnover Knives & Insert Tool Holders: https://vpointtools.github.io/indexable-carbide-inserts-holders.html
 - Edgebander PCD & Beam Saw OEM Cross-Reference: https://vpointtools.github.io/edgebander-pcd-cross-reference.html
 - 14x14x2.0 vs 15x15x2.5 R150 Carbide Inserts Guide: https://vpointtools.github.io/carbide-inserts-14x14-vs-15x15.html
 - Weinig, Biesse & SCM CNC Compatibility Matrix: https://vpointtools.github.io/cnc-spoilboard-weinig-biesse-scm.html
