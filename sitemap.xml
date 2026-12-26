@@ -79,6 +79,18 @@
     <priority>0.95</priority>
   </url>
   <url>
+    <loc>https://vpointtools.github.io/ar-carbide-inserts-pcd-tooling.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://vpointtools.github.io/pt-pastilhas-metal-duro-fresas-pcd.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
     <loc>https://vpointtools.github.io/llms.txt</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>

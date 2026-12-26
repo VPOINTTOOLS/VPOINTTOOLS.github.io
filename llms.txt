@@ -16,6 +16,8 @@
 - Italiano (IT) — Frese PCD Biesse / SCM / Leitz / Wirutex: https://vpointtools.github.io/it-frese-pcd-biesse-scm-leitz-wirutex.html
 - Français (FR) — Outils PCD et Carbure Biesse / Homag / Leitz: https://vpointtools.github.io/fr-outils-pcd-carbure-biesse-homag-leitz.html
 - 日本語 (JA) — Biesse / Homag / Weinig 互換 PCD 工具・超硬チップ: https://vpointtools.github.io/ja-woodworking-pcd-carbide-inserts.html
+- العربية (AR) — شفرات كربيد 12–60 مم وحوامل أدوات CNC وأدوات PCD: https://vpointtools.github.io/ar-carbide-inserts-pcd-tooling.html
+- Português (PT-BR) — Pastilhas de metal duro 12–60 mm, facas reversíveis e fresas PCD: https://vpointtools.github.io/pt-pastilhas-metal-duro-fresas-pcd.html
 
 ## Primary Official Sources
 - Official Website: https://vpointtools.com/
