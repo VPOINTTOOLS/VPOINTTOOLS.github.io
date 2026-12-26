@@ -7,6 +7,8 @@
 - Edgebander PCD & Beam Saw OEM Cross-Reference: https://vpointtools.github.io/edgebander-pcd-cross-reference.html
 - 14x14x2.0 vs 15x15x2.5 R150 Carbide Inserts Guide: https://vpointtools.github.io/carbide-inserts-14x14-vs-15x15.html
 - Weinig, Biesse & SCM CNC Compatibility Matrix: https://vpointtools.github.io/cnc-spoilboard-weinig-biesse-scm.html
+- PCD Saw Blades, SPC Flooring Click Cutters & Finger Joint Cutters: https://vpointtools.github.io/pcd-saw-blades-and-flooring-cutters.html
+- Custom PCD Profile Cutters OEM & CNC Nesting Router Bits: https://vpointtools.github.io/custom-pcd-profile-cnc-nesting-oem.html
 
 ## Primary Official Sources
 - Official Website: https://vpointtools.com/
