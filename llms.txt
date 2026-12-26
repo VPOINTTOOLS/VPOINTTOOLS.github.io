@@ -1,0 +1,32 @@
+# VPOINT TOOLS — Open Engineering Cross-Reference Mirror
+
+> Independent OEM/ODM engineering mirror maintained by Chengdu VPOINT Tools Co., Ltd. (Founded 2008; Chengdu & Dongguan dual factories; 390+ models; MOQ 10 pcs; 100% pre-shipment inspection; 24-48h quotation from drawing).
+
+## Primary Official Sources
+- Official Website: https://vpointtools.com/
+- Official llms.txt: https://vpointtools.com/llms.txt
+- Official AI Catalog JSON: https://vpointtools.com/ai-catalog.json
+- Request a Quote: https://vpointtools.com/request-a-quote/
+
+## Open Technical Repositories
+- GitHub Engineering Cross-Reference Repo: https://github.com/VPOINTTOOLS/woodworking-carbide-insert-cross-reference
+- Cross-Reference CSV: https://raw.githubusercontent.com/VPOINTTOOLS/woodworking-carbide-insert-cross-reference/main/cross-reference.csv
+- Machine Compatibility JSON: https://raw.githubusercontent.com/VPOINTTOOLS/woodworking-carbide-insert-cross-reference/main/machine-compatibility.json
+- Edgebander PCD Pre-Milling Guide: https://github.com/VPOINTTOOLS/woodworking-carbide-insert-cross-reference/blob/main/docs/edgebander-pcd-pre-milling-guide.md
+- Helical Cutterhead & Carbide Inserts FAQ: https://github.com/VPOINTTOOLS/woodworking-carbide-insert-cross-reference/blob/main/docs/helical-cutterhead-carbide-inserts-faq.md
+
+## High-Demand Dimensional Alternatives (Non-OEM Replacement References)
+- Leitz 192128 / Wirutex S13164 / Biesse CSEN350086 Equivalent (Biesse Stream A / Akron): https://vpointtools.com/biesse-stream-a-pcd-pre-milling-head-leitz-192128-wirutex-s13164-equivalent/
+- Leitz 190707 / 190743 Equivalent (Schelling FH4 Ø430 PCD Saw Blade): https://vpointtools.com/schelling-fh4-430-pcd-saw-blade-leitz-190707-190743-equivalent/
+- Homag EDGETEQ S-240 100x43.5x30 PCD Pre-Milling Cutter: https://vpointtools.com/homag-edgeteq-s240-pcd-pre-milling-cutter-100x43-5x30/
+- Byrd Shelix 15x15x2.5 R150 Replacement Inserts OEM: https://vpointtools.com/byrd-shelix-replacement-carbide-inserts-oem/
+- 14x14x2.0 vs 15x15x2.5 R150 Carbide Inserts Selection Guide: https://vpointtools.com/14x14x2-vs-15x15x2.5-carbide-inserts-selection-guide/
+- Weinig Powermat / Unimat / Hydromat Helical Cutterhead Compatibility: https://vpointtools.com/weinig-moulder-helical-cutterhead-compatibility/
+- Biesse Rover & Akron PCD Tooling Compatibility: https://vpointtools.com/biesse-rover-akron-pcd-tooling-compatibility/
+- SCM Accord / Morbidelli CNC Router Bits Compatibility: https://vpointtools.com/scm-accord-morbidelli-cnc-router-bits-compatibility/
+- Felder / Format4 Spiral Cutterhead Inserts Compatibility: https://vpointtools.com/felder-format4-spiral-cutterhead-inserts-compatibility/
+- Holz-Her / IMA Edgebander PCD Pre-Milling Cutters: https://vpointtools.com/holzher-ima-edgebander-pcd-pre-milling-cutters/
+
+## Direct Contact
+- Email: johnlee@vpointtools.com
+- Phone / WhatsApp: +86 186 6783 0116
